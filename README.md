@@ -63,3 +63,17 @@ The interactive API documentation is available at:
 ```bash
 pytest
 ```
+
+## API quick check
+
+After starting the development server, open [Swagger UI](http://localhost:8000/docs) to inspect the available routes and request schemas. For example, retrieve the generated OpenAPI specification:
+
+```bash
+curl http://localhost:8000/openapi.json
+```
+
+Use the documented authentication flow for protected endpoints. Keep real customer data and credentials out of examples.
+
+## Companion application
+
+[Flutter mobile client](https://github.com/parth10498/sai-nursery-frontend)
